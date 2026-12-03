@@ -3,9 +3,6 @@
 MSc student in **Computational Science and Engineering at ETH Zurich** (specialization: Control Systems),
 with a B.Sc. in Mathematics for Engineering from Politecnico di Torino.
 
-My interests span **probabilistic machine learning**, **generative models** and **reinforcement learning**,
-as well as **applied mathematics**: optimization, dynamical systems and PDEs.
-
 ### Selected projects
 
 - **[Time Series Foundation Models for Renewable Energy Forecasting](https://github.com/MatteoPerfetti/ETHachi-TSFM)**
