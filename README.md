@@ -1,4 +1,4 @@
-## Hi, I'm Davide 👋
+## Hi, I'm Davide :))
 
 MSc student in **Computational Science and Engineering at ETH Zurich** (specialization: Control Systems),
 with a B.Sc. in Mathematics for Engineering from Politecnico di Torino.
